@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Old Is Gold | Appliance Repair</title>
+  <meta name="description" content="Expert home appliance repair and genuine spare parts in Arrah.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="header">
+  <a href="#" class="logo">OLD <span>IS GOLD</span></a>
+  <nav>
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#parts">Spare Parts</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav-btn" href="https://wa.me/917061451876">Book a Service</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <p class="tagline">TRUSTED APPLIANCE REPAIR IN ARRAH</p>
+    <h1>Expert Appliance Repair <span>You Can Trust.</span></h1>
+    <p>We repair, restore and maintain your home appliances with experienced technicians and genuine spare parts.</p>
+    <div class="hero-buttons">
+      <a href="https://wa.me/917061451876" class="gold-btn">Book a Service</a>
+      <a href="#parts" class="outline-btn">Buy Spare Parts</a>
+    </div>
+    <div class="trust">
+      Experienced Technicians • Genuine Parts • Affordable Pricing
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <p class="tagline">WHAT WE DO</p>
+  <h2>Our Repair Services</h2>
+  <p class="section-desc">Professional repair solutions for your home appliances.</p>
+
+  <div class="service-grid">
+    <div class="service-card">
+      <div class="service-icon">❄️</div>
+      <h3>Air Conditioners</h3>
+      <p>AC repair, servicing and maintenance.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🧊</div>
+      <h3>Refrigerators</h3>
+      <p>Expert refrigerator repair solutions.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🫧</div>
+      <h3>Washing Machines</h3>
+      <p>Washing machine repair and maintenance.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">♨️</div>
+      <h3>Ovens</h3>
+      <p>Microwave and OTG repair services.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">🚿</div>
+      <h3>Geysers</h3>
+      <p>Water heater repair and servicing.</p>
+    </div>
+  </div>
+</section>
+
+<section class="parts" id="parts">
+  <p class="tagline">QUALITY YOU CAN TRUST</p>
+  <h2>Genuine Spare Parts</h2>
+  <p>We also sell genuine spare parts for ACs, refrigerators, washing machines, ovens and geysers.</p>
+  <a href="https://wa.me/917061451876" class="gold-btn">Enquire for Spare Parts</a>
+</section>
+
+<section class="pricing">
+  <p class="tagline">SIMPLE & TRANSPARENT</p>
+  <h2>Service Charges</h2>
+  <div class="price-grid">
+    <div class="price-card">
+      <h3>In Town</h3>
+      <h2>₹300</h2>
+      <p>Service visit charge</p>
+    </div>
+    <div class="price-card">
+      <h3>Out of Town</h3>
+      <h2>₹400</h2>
+      <p>Service visit charge</p>
+    </div>
+  </div>
+  <p class="small">Repair and spare part costs, if any, may be additional.</p>
+</section>
+
+<section class="contact" id="contact">
+  <p class="tagline">GET IN TOUCH</p>
+  <h2>Need an Appliance Repaired?</h2>
+  <p>Contact us today. We are ready to help!</p>
+  <p><strong>Phone:</strong> 7061451876</p>
+  <p><strong>Location:</strong> Near Town School, Arrah</p>
+  <a href="https://wa.me/917061451876" class="gold-btn">Chat on WhatsApp</a>
+  <a href="tel:7061451876" class="call-btn">Call Now</a>
+</section>
+
+<footer>
+  <a href="#" class="logo">OLD <span>IS GOLD</span></a>
+  <p>Repair it. Restore it. Make it last.</p>
+  <p>© 2026 Old Is Gold. All Rights Reserved.</p>
+</footer>
+
+<a href="https://wa.me/917061451876" class="whatsapp">WhatsApp</a>
+
+<script src="script.js"></script>
+</body>
+</html>
